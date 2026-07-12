@@ -1,0 +1,21 @@
+{
+    "name": "Certificate Plugin",
+    "slug": "certificate",
+    "version": "1.0.0",
+    "description": "Plugin untuk menghasilkan dan mengelola sertifikat penyelesaian kursus",
+    "author": "LMS Developer",
+    "website": "",
+    "icon": "fas fa-certificate",
+    "enabled": true,
+    "requires_migration": true,
+    "assets": [
+        "certificate/views/index.blade.php",
+        "certificate/views/show.blade.php",
+        "certificate/views/verify.blade.php"
+    ],
+    "permissions": [
+        "view_certificates",
+        "download_certificate",
+        "verify_certificate"
+    ]
+}

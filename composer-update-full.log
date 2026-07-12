@@ -1,0 +1,26 @@
+Loading composer repositories with package information
+Updating dependencies
+Nothing to modify in lock file
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Nothing to install, update or remove
+Package fruitcake/laravel-cors is abandoned, you should avoid using it. No replacement was suggested.
+Package swiftmailer/swiftmailer is abandoned, you should avoid using it. Use symfony/mailer instead.
+Package maximebf/debugbar is abandoned, you should avoid using it. Use php-debugbar/php-debugbar instead.
+Generating optimized autoload files
+> Illuminate\Foundation\ComposerScripts::postAutoloadDump
+> @php artisan package:discover --ansi
+Discovered Package: [32mbarryvdh/laravel-debugbar[39m
+Discovered Package: [32mfacade/ignition[39m
+Discovered Package: [32mfideloper/proxy[39m
+Discovered Package: [32mfruitcake/laravel-cors[39m
+Discovered Package: [32mintervention/image[39m
+Discovered Package: [32mlaravel/socialite[39m
+Discovered Package: [32mlaravel/tinker[39m
+Discovered Package: [32mnesbot/carbon[39m
+Discovered Package: [32mnunomaduro/collision[39m
+[32mPackage manifest generated successfully.[39m
+81 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+Found 11 security vulnerability advisories affecting 3 packages.
+Run "composer audit" for a full list of advisories.
